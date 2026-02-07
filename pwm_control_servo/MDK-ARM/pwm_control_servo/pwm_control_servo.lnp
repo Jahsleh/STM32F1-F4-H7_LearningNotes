@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"pwm_control_servo\startup_stm32f103xb.o"
+"pwm_control_servo\main.o"
+"pwm_control_servo\gpio.o"
+"pwm_control_servo\tim.o"
+"pwm_control_servo\stm32f1xx_it.o"
+"pwm_control_servo\stm32f1xx_hal_msp.o"
+"pwm_control_servo\stm32f1xx_hal_gpio_ex.o"
+"pwm_control_servo\stm32f1xx_hal_tim.o"
+"pwm_control_servo\stm32f1xx_hal_tim_ex.o"
+"pwm_control_servo\stm32f1xx_hal.o"
+"pwm_control_servo\stm32f1xx_hal_rcc.o"
+"pwm_control_servo\stm32f1xx_hal_rcc_ex.o"
+"pwm_control_servo\stm32f1xx_hal_gpio.o"
+"pwm_control_servo\stm32f1xx_hal_dma.o"
+"pwm_control_servo\stm32f1xx_hal_cortex.o"
+"pwm_control_servo\stm32f1xx_hal_pwr.o"
+"pwm_control_servo\stm32f1xx_hal_flash.o"
+"pwm_control_servo\stm32f1xx_hal_flash_ex.o"
+"pwm_control_servo\stm32f1xx_hal_exti.o"
+"pwm_control_servo\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "pwm_control_servo\pwm_control_servo.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "pwm_control_servo.map" -o pwm_control_servo\pwm_control_servo.axf

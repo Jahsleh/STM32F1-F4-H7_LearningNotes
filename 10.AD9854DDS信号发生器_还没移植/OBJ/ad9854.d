@@ -1,0 +1,13 @@
+..\OBJ\ad9854.o: ..\MY\ad9854\AD9854.c
+..\OBJ\ad9854.o: ..\MY\inc\AD9854.h
+..\OBJ\ad9854.o: ..\MY\inc\sys.h
+..\OBJ\ad9854.o: ..\CMSIS\stm32f10x.h
+..\OBJ\ad9854.o: ..\CMSIS\core_cm3.h
+..\OBJ\ad9854.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h
+..\OBJ\ad9854.o: ..\CMSIS\system_stm32f10x.h
+..\OBJ\ad9854.o: ..\USER\stm32f10x_conf.h
+..\OBJ\ad9854.o: ..\FWLib\inc\stm32f10x_gpio.h
+..\OBJ\ad9854.o: ..\CMSIS\stm32f10x.h
+..\OBJ\ad9854.o: ..\FWLib\inc\stm32f10x_rcc.h
+..\OBJ\ad9854.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\string.h
+..\OBJ\ad9854.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\stdio.h

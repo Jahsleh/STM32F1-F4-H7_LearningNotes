@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"zhang_step_motor_pules_control\startup_stm32f103xb.o"
+"zhang_step_motor_pules_control\main.o"
+"zhang_step_motor_pules_control\gpio.o"
+"zhang_step_motor_pules_control\dma.o"
+"zhang_step_motor_pules_control\tim.o"
+"zhang_step_motor_pules_control\stm32f1xx_it.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_msp.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_gpio_ex.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_tim.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_tim_ex.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_rcc.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_rcc_ex.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_gpio.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_dma.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_cortex.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_pwr.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_flash.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_flash_ex.o"
+"zhang_step_motor_pules_control\stm32f1xx_hal_exti.o"
+"zhang_step_motor_pules_control\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "ZHANG_Step_Motor_Pules_Control\ZHANG_Step_Motor_Pules_Control.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ZHANG_Step_Motor_Pules_Control.map" -o ZHANG_Step_Motor_Pules_Control\ZHANG_Step_Motor_Pules_Control.axf

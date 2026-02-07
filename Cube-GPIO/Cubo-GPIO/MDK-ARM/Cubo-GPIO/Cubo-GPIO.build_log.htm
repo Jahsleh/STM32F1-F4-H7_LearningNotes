@@ -1,0 +1,79 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.24.2.86
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: kz kzjaha, kz, LIC=UB4FW-QPBFJ-NTD3G-V92ND-R27WR-VJLXK
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.26.2.0
+Toolchain Path:  D:\keil 5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.26.2.0
+Dialog DLL:      DCM.DLL V1.17.2.0
+Target DLL:      CMSIS_AGDI.dll V1.30.6.0
+Dialog DLL:      TCM.DLL V1.36.1.0
+ 
+<h2>Project:</h2>
+C:\Users\kzjaha\Desktop\My_MCU-STM32F1\Cube-GPIO\Cubo-GPIO\MDK-ARM\Cubo-GPIO.uvprojx
+Project File Date:  01/25/2021
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\keil 5\ARM\ARMCC\Bin'
+Build target 'Cubo-GPIO'
+compiling main.c...
+../Core/Src/main.c(138): error:  #20: identifier "GPIO_Pin_0" is undefined
+  		if(Key_Scan(GPIOA,GPIO_Pin_0 == KEY_ON)
+../Core/Src/main.c(139): error:  #18: expected a ")"
+  			LED_B_Toggle;
+../Core/Src/main.c(146): warning:  #12-D: parsing restarts here after previous syntax error
+  }
+../Core/Src/main.c(146): error:  #127: expected a statement
+  }
+../Core/Src/main.c(153): error:  #65: expected a ";"
+  {
+../Core/Src/main.c(174): warning:  #12-D: parsing restarts here after previous syntax error
+    RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV1;
+../Core/Src/main.c(175): warning:  #111-D: statement is unreachable
+    RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV1;
+../Core/Src/main.c(175): error:  #20: identifier "RCC_ClkInitStruct" is undefined
+    RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV1;
+../Core/Src/main.c: 3 warnings, 5 errors
+compiling bsp_key.c...
+..\User\KEY\bsp_key.c(22): error:  #169: expected a declaration
+  {
+..\User\KEY\bsp_key.c: 0 warnings, 1 error
+"Cubo-GPIO\Cubo-GPIO.axf" - 6 Error(s), 3 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.4.0.pack
+                ARM.CMSIS.5.4.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.1.2
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.1.0.pack
+                Keil.STM32F1xx_DFP.2.1.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Cubo-GPIO
+  D:\keil 5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+  D:\keil 5\ARM\PACK\Keil\STM32F1xx_DFP\2.1.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.1.2
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"uart_robot_control\startup_stm32f103xb.o"
+"uart_robot_control\main.o"
+"uart_robot_control\gpio.o"
+"uart_robot_control\usart.o"
+"uart_robot_control\stm32f1xx_it.o"
+"uart_robot_control\stm32f1xx_hal_msp.o"
+"uart_robot_control\fashion_star_uart_servo.o"
+"uart_robot_control\ring_buffer.o"
+"uart_robot_control\stm32f1xx_hal_gpio_ex.o"
+"uart_robot_control\stm32f1xx_hal_tim.o"
+"uart_robot_control\stm32f1xx_hal_tim_ex.o"
+"uart_robot_control\stm32f1xx_hal_uart.o"
+"uart_robot_control\stm32f1xx_hal.o"
+"uart_robot_control\stm32f1xx_hal_rcc.o"
+"uart_robot_control\stm32f1xx_hal_rcc_ex.o"
+"uart_robot_control\stm32f1xx_hal_gpio.o"
+"uart_robot_control\stm32f1xx_hal_dma.o"
+"uart_robot_control\stm32f1xx_hal_cortex.o"
+"uart_robot_control\stm32f1xx_hal_pwr.o"
+"uart_robot_control\stm32f1xx_hal_flash.o"
+"uart_robot_control\stm32f1xx_hal_flash_ex.o"
+"uart_robot_control\stm32f1xx_hal_exti.o"
+"uart_robot_control\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "UART_ROBOT_CONTROL\UART_ROBOT_CONTROL.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "UART_ROBOT_CONTROL.map" -o UART_ROBOT_CONTROL\UART_ROBOT_CONTROL.axf

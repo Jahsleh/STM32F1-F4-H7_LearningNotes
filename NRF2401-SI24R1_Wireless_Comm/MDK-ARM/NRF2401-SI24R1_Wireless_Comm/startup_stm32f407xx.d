@@ -1,0 +1,1 @@
+nrf2401-si24r1_wireless_comm\startup_stm32f407xx.o: startup_stm32f407xx.s

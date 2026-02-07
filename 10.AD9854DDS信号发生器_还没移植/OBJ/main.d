@@ -1,0 +1,13 @@
+..\OBJ\main.o: main.c
+..\OBJ\main.o: ..\CMSIS\stm32f10x.h
+..\OBJ\main.o: ..\CMSIS\core_cm3.h
+..\OBJ\main.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h
+..\OBJ\main.o: ..\CMSIS\system_stm32f10x.h
+..\OBJ\main.o: ..\USER\stm32f10x_conf.h
+..\OBJ\main.o: ..\FWLib\inc\stm32f10x_gpio.h
+..\OBJ\main.o: ..\CMSIS\stm32f10x.h
+..\OBJ\main.o: ..\FWLib\inc\stm32f10x_rcc.h
+..\OBJ\main.o: ..\MY\inc\AD9854.h
+..\OBJ\main.o: ..\MY\inc\sys.h
+..\OBJ\main.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\string.h
+..\OBJ\main.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\stdio.h

@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+"binghe_bycicle\startup_stm32g030xx.o"
+"binghe_bycicle\main.o"
+"binghe_bycicle\gpio.o"
+"binghe_bycicle\tim.o"
+"binghe_bycicle\stm32g0xx_it.o"
+"binghe_bycicle\stm32g0xx_hal_msp.o"
+"binghe_bycicle\stm32g0xx_hal_tim.o"
+"binghe_bycicle\stm32g0xx_hal_tim_ex.o"
+"binghe_bycicle\stm32g0xx_hal_rcc.o"
+"binghe_bycicle\stm32g0xx_hal_rcc_ex.o"
+"binghe_bycicle\stm32g0xx_ll_rcc.o"
+"binghe_bycicle\stm32g0xx_hal_flash.o"
+"binghe_bycicle\stm32g0xx_hal_flash_ex.o"
+"binghe_bycicle\stm32g0xx_hal_gpio.o"
+"binghe_bycicle\stm32g0xx_hal_dma.o"
+"binghe_bycicle\stm32g0xx_hal_dma_ex.o"
+"binghe_bycicle\stm32g0xx_ll_dma.o"
+"binghe_bycicle\stm32g0xx_hal_pwr.o"
+"binghe_bycicle\stm32g0xx_hal_pwr_ex.o"
+"binghe_bycicle\stm32g0xx_hal_cortex.o"
+"binghe_bycicle\stm32g0xx_hal.o"
+"binghe_bycicle\stm32g0xx_hal_exti.o"
+"binghe_bycicle\system_stm32g0xx.o"
+--strict --scatter "BingHe_Bycicle\BingHe_Bycicle.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "BingHe_Bycicle.map" -o BingHe_Bycicle\BingHe_Bycicle.axf

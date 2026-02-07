@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"cubo-gpio\startup_stm32f103xe.o"
+"cubo-gpio\main.o"
+"cubo-gpio\gpio.o"
+"cubo-gpio\stm32f1xx_it.o"
+"cubo-gpio\stm32f1xx_hal_msp.o"
+"cubo-gpio\bsp_led.o"
+"cubo-gpio\stm32f1xx_hal_gpio_ex.o"
+"cubo-gpio\stm32f1xx_hal_tim.o"
+"cubo-gpio\stm32f1xx_hal_tim_ex.o"
+"cubo-gpio\stm32f1xx_hal.o"
+"cubo-gpio\stm32f1xx_hal_rcc.o"
+"cubo-gpio\stm32f1xx_hal_rcc_ex.o"
+"cubo-gpio\stm32f1xx_hal_gpio.o"
+"cubo-gpio\stm32f1xx_hal_dma.o"
+"cubo-gpio\stm32f1xx_hal_cortex.o"
+"cubo-gpio\stm32f1xx_hal_pwr.o"
+"cubo-gpio\stm32f1xx_hal_flash.o"
+"cubo-gpio\stm32f1xx_hal_flash_ex.o"
+"cubo-gpio\stm32f1xx_hal_exti.o"
+"cubo-gpio\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Cubo-GPIO\Cubo-GPIO.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Cubo-GPIO.map" -o Cubo-GPIO\Cubo-GPIO.axf

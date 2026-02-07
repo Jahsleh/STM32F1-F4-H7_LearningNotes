@@ -1,0 +1,110 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.24.2.86
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: kz kzjaha, kz, LIC=UB4FW-QPBFJ-NTD3G-V92ND-R27WR-VJLXK
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.26.2.0
+Toolchain Path:  D:\keil 5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.26.2.0
+Dialog DLL:      DCM.DLL V1.17.2.0
+Target DLL:      CMSIS_AGDI.dll V1.30.6.0
+Dialog DLL:      TCM.DLL V1.36.1.0
+ 
+<h2>Project:</h2>
+C:\Users\kzjaha\Desktop\My_MCU-STM32F1\XunLuoXiaoChe_7Yue5Hao\MDK-ARM\XunLuoXiaoChe_7Yue5Hao.uvprojx
+Project File Date:  07/08/2023
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\keil 5\ARM\ARMCC\Bin'
+Build target 'XunLuoXiaoChe_7Yue5Hao'
+compiling Task_Planning.c...
+..\User\Task_Planning.c(54): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx[Task_cnt]+0.005) && Chassis_Odem.Center >= (Task_xx[Task_cnt]-0.005)\
+..\User\Task_Planning.c(54): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx[Task_cnt]+0.005) && Chassis_Odem.Center >= (Task_xx[Task_cnt]-0.005)\
+..\User\Task_Planning.c(55): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle<= (Task_yy[Task_cnt]+0.5) && angle.Z_angle >= (Task_yy[Task_cnt]-0.5) && Task_cnt <17\
+..\User\Task_Planning.c(55): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle<= (Task_yy[Task_cnt]+0.5) && angle.Z_angle >= (Task_yy[Task_cnt]-0.5) && Task_cnt <17\
+..\User\Task_Planning.c(68): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,0);	
+..\User\Task_Planning.c(72): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,1);
+..\User\Task_Planning.c(76): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Task_cnt_back == -1 && Chassis_Odem.Center <= (0.005) && Chassis_Odem.Center >= (-0.005)\
+..\User\Task_Planning.c(77): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (0.5) && angle.Z_angle >= (-0.5))
+..\User\Task_Planning.c(79): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,0);
+..\User\Task_Planning.c(84): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,1);	
+..\User\Task_Planning.c(87): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx[Task_cnt_back]+0.005) && Chassis_Odem.Center >= (Task_xx[Task_cnt_back]-0.005)\
+..\User\Task_Planning.c(87): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx[Task_cnt_back]+0.005) && Chassis_Odem.Center >= (Task_xx[Task_cnt_back]-0.005)\
+..\User\Task_Planning.c(88): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (Task_yy[Task_cnt_back]+0.5) && angle.Z_angle >= (Task_yy[Task_cnt_back]-0.5)\
+..\User\Task_Planning.c(88): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (Task_yy[Task_cnt_back]+0.5) && angle.Z_angle >= (Task_yy[Task_cnt_back]-0.5)\
+..\User\Task_Planning.c(102): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx1[Task_cnt1]+0.005) && Chassis_Odem.Center >= (Task_xx1[Task_cnt1]-0.005)\
+..\User\Task_Planning.c(102): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx1[Task_cnt1]+0.005) && Chassis_Odem.Center >= (Task_xx1[Task_cnt1]-0.005)\
+..\User\Task_Planning.c(121): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Task_cnt_back1 == -1 && Chassis_Odem.Center <= (0.005) && Chassis_Odem.Center >= (-0.005)\
+..\User\Task_Planning.c(122): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (0.5) && angle.Z_angle >= (-0.5))
+..\User\Task_Planning.c(124): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,0);
+..\User\Task_Planning.c(129): warning:  #188-D: enumerated type mixed with another type
+  		HAL_GPIO_WritePin(GPIOC,GPIO_PIN_8,1);	
+..\User\Task_Planning.c(132): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx1[Task_cnt_back1]+0.005) && Chassis_Odem.Center >= (Task_xx1[Task_cnt_back1]-0.005)\
+..\User\Task_Planning.c(132): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(Chassis_Odem.Center <= (Task_xx1[Task_cnt_back1]+0.005) && Chassis_Odem.Center >= (Task_xx1[Task_cnt_back1]-0.005)\
+..\User\Task_Planning.c(133): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (Task_yy1[Task_cnt_back1]+0.5) && angle.Z_angle >= (Task_yy1[Task_cnt_back1]-0.5)\
+..\User\Task_Planning.c(133): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		&& angle.Z_angle <= (Task_yy1[Task_cnt_back1]+0.5) && angle.Z_angle >= (Task_yy1[Task_cnt_back1]-0.5)\
+..\User\Task_Planning.c: 24 warnings, 0 errors
+linking...
+Program Size: Code=22344 RO-data=744 RW-data=360 ZI-data=2312  
+FromELF: creating hex file...
+"XunLuoXiaoChe_7Yue5Hao\XunLuoXiaoChe_7Yue5Hao.axf" - 0 Error(s), 24 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.9.0.pack
+                Keil.STM32F4xx_DFP.2.9.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_XunLuoXiaoChe_7Yue5Hao
+  D:\keil 5\ARM\PACK\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+  D:\keil 5\ARM\PACK\Keil\STM32F4xx_DFP\2.9.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

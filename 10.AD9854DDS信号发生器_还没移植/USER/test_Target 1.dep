@@ -1,0 +1,61 @@
+Dependencies for Project 'test', Target 'Target 1': (DO NOT MODIFY !)
+F (.\main.c)(0x5B1FD690)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\main.o" --omf_browse "..\OBJ\main.crf" --depend "..\OBJ\main.d")
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\MY\inc\AD9854.h)(0x5B1FD486)
+I (..\MY\inc\sys.h)(0x56376F40)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\string.h)(0x50F96150)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdio.h)(0x50F96150)
+F (.\stm32f10x_it.c)(0x54C83FA4)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\stm32f10x_it.o" --omf_browse "..\OBJ\stm32f10x_it.crf" --depend "..\OBJ\stm32f10x_it.d")
+I (stm32f10x_it.h)(0x4D99A59E)
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (..\FWLib\src\stm32f10x_gpio.c)(0x4D79EEC6)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\stm32f10x_gpio.o" --omf_browse "..\OBJ\stm32f10x_gpio.crf" --depend "..\OBJ\stm32f10x_gpio.d")
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (..\FWLib\src\stm32f10x_rcc.c)(0x4D783BB4)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\stm32f10x_rcc.o" --omf_browse "..\OBJ\stm32f10x_rcc.crf" --depend "..\OBJ\stm32f10x_rcc.d")
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+F (..\CMSIS\core_cm3.c)(0x4C0C587E)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\core_cm3.o" --omf_browse "..\OBJ\core_cm3.crf" --depend "..\OBJ\core_cm3.d")
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+F (..\CMSIS\system_stm32f10x.c)(0x4D783CB0)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\system_stm32f10x.o" --omf_browse "..\OBJ\system_stm32f10x.crf" --depend "..\OBJ\system_stm32f10x.d")
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (..\CMSIS\startup\arm\startup_stm32f10x_hd.s)(0x4D783CDE)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --apcs=interwork -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x --list "..\OBJ\startup_stm32f10x_hd.lst" --xref -o "..\OBJ\startup_stm32f10x_hd.o" --depend "..\OBJ\startup_stm32f10x_hd.d")
+F (..\MY\ad9854\AD9854.c)(0x5B1FCFD0)(-c --cpu Cortex-M3 -D__EVAL -g -O3 --apcs=interwork -I..\USER -I..\FWLib\inc -I..\CMSIS -I..\MY\inc -I D:\MDK4.7\ARM\RV31\INC -I D:\MDK4.7\ARM\CMSIS\Include -I D:\MDK4.7\ARM\Inc\ST\STM32F10x -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o "..\OBJ\ad9854.o" --omf_browse "..\OBJ\ad9854.crf" --depend "..\OBJ\ad9854.d")
+I (..\MY\inc\AD9854.h)(0x5B1FD486)
+I (..\MY\inc\sys.h)(0x56376F40)
+I (..\CMSIS\stm32f10x.h)(0x4D783CB4)
+I (..\CMSIS\core_cm3.h)(0x4D523B58)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h)(0x50F96150)
+I (..\CMSIS\system_stm32f10x.h)(0x4D783CAA)
+I (..\USER\stm32f10x_conf.h)(0x5A0D0010)
+I (..\FWLib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (..\FWLib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\string.h)(0x50F96150)
+I (D:\MDK4.7\ARM\ARMCC\bin\..\include\stdio.h)(0x50F96150)

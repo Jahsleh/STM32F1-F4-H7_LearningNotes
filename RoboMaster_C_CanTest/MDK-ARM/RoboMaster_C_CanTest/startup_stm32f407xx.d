@@ -1,0 +1,1 @@
+robomaster_c_cantest\startup_stm32f407xx.o: startup_stm32f407xx.s

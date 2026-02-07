@@ -1,0 +1,1 @@
+f103zet6_can_test_motorrun\startup_stm32f103xe.o: startup_stm32f103xe.s

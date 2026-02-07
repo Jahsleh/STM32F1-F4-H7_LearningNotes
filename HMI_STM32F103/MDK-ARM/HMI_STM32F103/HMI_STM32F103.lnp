@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"hmi_stm32f103\startup_stm32f103xb.o"
+"hmi_stm32f103\main.o"
+"hmi_stm32f103\gpio.o"
+"hmi_stm32f103\usart.o"
+"hmi_stm32f103\stm32f1xx_it.o"
+"hmi_stm32f103\stm32f1xx_hal_msp.o"
+"hmi_stm32f103\stm32f1xx_hal_gpio_ex.o"
+"hmi_stm32f103\stm32f1xx_hal_tim.o"
+"hmi_stm32f103\stm32f1xx_hal_tim_ex.o"
+"hmi_stm32f103\stm32f1xx_hal_uart.o"
+"hmi_stm32f103\stm32f1xx_hal.o"
+"hmi_stm32f103\stm32f1xx_hal_rcc.o"
+"hmi_stm32f103\stm32f1xx_hal_rcc_ex.o"
+"hmi_stm32f103\stm32f1xx_hal_gpio.o"
+"hmi_stm32f103\stm32f1xx_hal_dma.o"
+"hmi_stm32f103\stm32f1xx_hal_cortex.o"
+"hmi_stm32f103\stm32f1xx_hal_pwr.o"
+"hmi_stm32f103\stm32f1xx_hal_flash.o"
+"hmi_stm32f103\stm32f1xx_hal_flash_ex.o"
+"hmi_stm32f103\stm32f1xx_hal_exti.o"
+"hmi_stm32f103\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "HMI_STM32F103\HMI_STM32F103.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "HMI_STM32F103.map" -o HMI_STM32F103\HMI_STM32F103.axf

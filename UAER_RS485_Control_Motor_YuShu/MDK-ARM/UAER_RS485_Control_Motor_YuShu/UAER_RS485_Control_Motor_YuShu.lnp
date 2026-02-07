@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"uaer_rs485_control_motor_yushu\startup_stm32f103xb.o"
+"uaer_rs485_control_motor_yushu\main.o"
+"uaer_rs485_control_motor_yushu\gpio.o"
+"uaer_rs485_control_motor_yushu\usart.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_it.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_msp.o"
+"uaer_rs485_control_motor_yushu\a1_motor.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_gpio_ex.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_tim.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_tim_ex.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_uart.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_rcc.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_rcc_ex.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_gpio.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_dma.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_cortex.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_pwr.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_flash.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_flash_ex.o"
+"uaer_rs485_control_motor_yushu\stm32f1xx_hal_exti.o"
+"uaer_rs485_control_motor_yushu\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "UAER_RS485_Control_Motor_YuShu\UAER_RS485_Control_Motor_YuShu.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "UAER_RS485_Control_Motor_YuShu.map" -o UAER_RS485_Control_Motor_YuShu\UAER_RS485_Control_Motor_YuShu.axf

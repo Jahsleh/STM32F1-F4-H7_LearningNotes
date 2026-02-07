@@ -1,0 +1,7 @@
+kalman.c:24:16:arm_mat_I3_f32	64	static
+kalman.c:33:16:arm_mat_zeros_f32	40	dynamic
+kalman.c:44:10:Kalman_Init	8	static
+kalman.c:63:30:Kalman_Run	72	static
+kalman.c:121:13:Kalman_Control_x	40	static
+kalman.c:143:13:Kalman_Control_y	40	static
+kalman.c:165:13:Kalman_Control_z	40	static

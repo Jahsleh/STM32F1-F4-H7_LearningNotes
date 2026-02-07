@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"get_huidu_iic_ganwei\startup_stm32f103xb.o"
+"get_huidu_iic_ganwei\main.o"
+"get_huidu_iic_ganwei\gpio.o"
+"get_huidu_iic_ganwei\i2c.o"
+"get_huidu_iic_ganwei\stm32f1xx_it.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_msp.o"
+"get_huidu_iic_ganwei\gw_grayscale_sensor.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_gpio_ex.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_i2c.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_rcc.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_rcc_ex.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_gpio.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_dma.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_cortex.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_pwr.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_flash.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_flash_ex.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_exti.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_tim.o"
+"get_huidu_iic_ganwei\stm32f1xx_hal_tim_ex.o"
+"get_huidu_iic_ganwei\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Get_HuiDu_IIC_GanWei\Get_HuiDu_IIC_GanWei.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Get_HuiDu_IIC_GanWei.map" -o Get_HuiDu_IIC_GanWei\Get_HuiDu_IIC_GanWei.axf

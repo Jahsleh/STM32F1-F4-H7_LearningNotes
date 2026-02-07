@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"diansai_pwm\startup_stm32f103xb.o"
+"diansai_pwm\bsp_pwm.o"
+"diansai_pwm\main.o"
+"diansai_pwm\gpio.o"
+"diansai_pwm\tim.o"
+"diansai_pwm\stm32f1xx_it.o"
+"diansai_pwm\stm32f1xx_hal_msp.o"
+"diansai_pwm\stm32f1xx_hal_gpio_ex.o"
+"diansai_pwm\stm32f1xx_hal_tim.o"
+"diansai_pwm\stm32f1xx_hal_tim_ex.o"
+"diansai_pwm\stm32f1xx_hal.o"
+"diansai_pwm\stm32f1xx_hal_rcc.o"
+"diansai_pwm\stm32f1xx_hal_rcc_ex.o"
+"diansai_pwm\stm32f1xx_hal_gpio.o"
+"diansai_pwm\stm32f1xx_hal_dma.o"
+"diansai_pwm\stm32f1xx_hal_cortex.o"
+"diansai_pwm\stm32f1xx_hal_pwr.o"
+"diansai_pwm\stm32f1xx_hal_flash.o"
+"diansai_pwm\stm32f1xx_hal_flash_ex.o"
+"diansai_pwm\stm32f1xx_hal_exti.o"
+"diansai_pwm\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "diansai_pwm\diansai_pwm.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "diansai_pwm.map" -o diansai_pwm\diansai_pwm.axf

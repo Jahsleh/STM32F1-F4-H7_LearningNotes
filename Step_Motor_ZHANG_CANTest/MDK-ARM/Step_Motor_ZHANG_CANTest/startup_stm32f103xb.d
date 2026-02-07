@@ -1,0 +1,1 @@
+step_motor_zhang_cantest\startup_stm32f103xb.o: startup_stm32f103xb.s

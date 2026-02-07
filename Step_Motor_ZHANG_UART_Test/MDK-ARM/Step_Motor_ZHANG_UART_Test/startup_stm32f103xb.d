@@ -1,0 +1,1 @@
+step_motor_zhang_uart_test\startup_stm32f103xb.o: startup_stm32f103xb.s

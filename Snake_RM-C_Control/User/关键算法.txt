@@ -1,0 +1,308 @@
+float theta = 0;
+int m = 1,n = 1,angle = 0;
+float t = 0;
+void Snake_Front_Mine1(void)  //三维前进
+{
+	t += 0.05;
+	float A1 = -0.8,omiga1 = 5,k1 = -2,gama1 = 0;
+	for(cnt = m;cnt <= 16;cnt += n)
+	{
+    theta = A1*sin(omiga1*t+k1*cnt)+gama1;
+		angle = theta*RADIAN;
+		FSUS_SetServoAngle(servoUsart,cnt,angle,interval,power,wait);		
+		HAL_Delay(5);
+	}
+}
+void Snake_Front_Mine8(void)  //三维后退
+{
+	t += 0.05;
+	float A1 = 0.8,omiga1 = 5,k1 = 2,gama1 = 0; //-0.3
+	for(cnt = m;cnt <= 16;cnt += n)
+	{
+    theta = A1*sin(omiga1*t+k1*cnt)+gama1;
+		angle = theta*RADIAN;
+		FSUS_SetServoAngle(servoUsart,cnt,angle,interval,power,wait);		
+		HAL_Delay(5);
+	}
+}
+
+void Snake_Front_Mine7(void)  //管道螺旋
+{
+	t += 0.05;
+	float A7 = 1.1,omiga7 = 3.14,k7 = 1.3,gama7 = 0;
+	for(cnt = m;cnt <= 16;cnt += n)
+	{
+    theta = A7*sin(omiga7*t+k7*cnt)+gama7;
+		angle = theta*RADIAN;
+		FSUS_SetServoAngle(servoUsart,cnt,angle,interval,power,wait);		
+		HAL_Delay(5);
+	}
+}
+void Snake_Front_Mine10(void)  //原地转圈向左（三维蠕动）
+{
+	t += 0.05;
+	float A = -0.6,omiga = 5;
+  for (cnt = 1;cnt <= 8;cnt++)
+	{
+    theta = A*sin(omiga*t+(-2)*cnt);
+//		float theta1 = -A*sin(omiga*t+(2)*cnt);
+    FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+//		FSUS_SetServoAngle(servoUsart,cnt+8,theta1*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+	A = 0.6,omiga = 5;
+	for (cnt = 9;cnt <= 16;cnt++)
+	{
+    theta = A*sin(omiga*t+(2)*cnt);
+    FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+void Snake_Front_Mine11(void)  //原地转圈向右
+{
+	t += 0.05;
+	float A = 0.6,omiga = 5;
+  for (cnt = 1;cnt <= 8;cnt++)
+	{
+    theta = A*sin(omiga*t+(2)*cnt);
+//		float theta1 = -A*sin(omiga*t+(2)*cnt);
+    FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+//		FSUS_SetServoAngle(servoUsart,cnt+8,theta1*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+	A = -0.6,omiga = 5;
+	for (cnt = 9;cnt <= 16;cnt++)
+	{
+    theta = A*sin(omiga*t+(-2)*cnt);
+    FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+
+int m1 = 2,n1 = 2;
+void Snake_Front_Mine6(void)
+{
+		FSUS_SetServoAngle(servoUsart,SERVO1,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO3,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO5,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO7,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO9,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO11,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO13,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO15,0,interval,power,wait);		
+	t += 0.05;
+	float A = -1,omiga = 5,k = 1,gama = 0;
+	for(cnt = m1;cnt <= 16;cnt += n1)
+	{
+    theta = A*sin(omiga*t+k*cnt)+gama;
+		angle = theta*RADIAN;
+		FSUS_SetServoAngle(servoUsart,cnt,angle,interval,power,wait);		
+		HAL_Delay(5);
+	}
+}
+
+/*滚动算法1，比另一个运算量和运行周期大了一点*/
+void Snake_Front_Mine2(void)
+{
+	t += 0.05;
+	float A_V2 = 20*(3.14/180);
+	int speed = 7;
+  for(int i=1,j=2;i<=15,j<=16;i+=2,j+=2)
+	{
+		cnt++;
+		float p_sin = A_V2*sin(t*speed)*RADIAN;
+		float p_cos = A_V2*cos(t*speed)*RADIAN;
+		if(cnt%2==0)p_sin = -p_sin,p_cos = -p_cos;
+		FSUS_SetServoAngle(servoUsart,i,p_sin,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,j,p_cos,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+
+/*滚动算法2，比上面的简单，运行周期短*/
+void Snake_Front_Mine3(void)
+{
+	t += 0.05;
+	float A = 0.4,omiga = -7;
+  for (cnt = 1;cnt <= 16;cnt++)
+	{
+     theta = A*sin(omiga*t+(3.14/2)*cnt);
+     FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+void Snake_Front_Mine9(void)
+{
+	t += 0.05;
+	float A = 0.4,omiga = 7;
+  for (cnt = 1;cnt <= 16;cnt++)
+	{
+     theta = A*sin(omiga*t+(3.14/2)*cnt);
+     FSUS_SetServoAngle(servoUsart,cnt,theta*RADIAN,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+
+void Snake_Front_Mine4(void)
+{
+	t += 0.05;
+	float A_V2 = 30*(3.14/180);
+	int speed = 5;
+  for(int i=1,j=2;i<=15,j<=16;i+=2,j+=2)
+	{
+		float p_sin = A_V2*sin(t*speed)*RADIAN;
+		float p_cos = A_V2*cos(t*speed)*RADIAN;
+		FSUS_SetServoAngle(servoUsart,i,p_sin,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,j,p_cos,interval,power,wait);	
+		HAL_Delay(5);
+	}
+}
+
+static float A = -0.5,omiga = 15,k = -2;
+void Snake_Front_Mine5(void)
+{
+	t += 0.05;
+	flag++;
+/*保留下面两行就会三维形态下原地转圈,不太好确定*/
+//	if(flag%15==0){A = -0.5;}
+//	else if(flag%15!=0){A = 0.5;}
+	for(cnt = 1;cnt <= 16;cnt++)
+	{
+    theta = A*sin(omiga*t+k*cnt)+0.5;
+		angle = theta*RADIAN;
+		if(cnt%2==0&&cnt!=1)FSUS_SetServoAngle(servoUsart,cnt,-angle,interval,power,wait);		
+		else FSUS_SetServoAngle(servoUsart,cnt,angle,interval,power,wait);
+		HAL_Delay(5);
+/*保留下面两行可以实现以越过的方式转圈,不太好确定*/
+//		if(cnt%4==0)A = A;
+//		if(cnt%4!=0&&A>0)A = -A;	
+	}
+}
+
+void Snake_Zero(void)
+{
+		FSUS_SetServoAngle(servoUsart,SERVO1,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO3,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO5,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO7,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO9,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO11,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO13,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO15,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO2,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO4,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO6,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO8,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO10,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO12,0,interval,power,wait);	
+		FSUS_SetServoAngle(servoUsart,SERVO14,0,interval,power,wait);		
+		FSUS_SetServoAngle(servoUsart,SERVO16,0,interval,power,wait);			
+//	HAL_Delay(150);
+}
+
+
+FSUS_STATUS FSUS_SetServoAngleByInterval(UART_HandleTypeDef *huart, uint8_t servo_id, \
+				float angle, uint16_t interval, uint16_t t_acc, \
+				uint16_t t_dec, uint16_t  power, uint8_t wait){
+	// 创建环形缓冲队列
+	const uint8_t size = 11;
+	uint8_t buffer[size+1];
+	RingBufferTypeDef ringBuf;
+	RingBuffer_Init(&ringBuf, size, buffer);	
+	// 数值约束
+	if(angle > 180.0f){
+		angle = 180.0f;
+	}else if(angle < -180.0f){
+		angle = -180.0f;
+	}
+	if (t_acc < 20){
+		t_acc = 20;
+	}
+	if (t_dec < 20){
+		t_dec = 20;
+	}
+	
+	// 协议打包
+	RingBuffer_WriteByte(&ringBuf, servo_id);
+	RingBuffer_WriteShort(&ringBuf, (int16_t)(10*angle));
+	RingBuffer_WriteUShort(&ringBuf, interval);
+	RingBuffer_WriteUShort(&ringBuf, t_acc);
+	RingBuffer_WriteUShort(&ringBuf, t_dec);
+	RingBuffer_WriteUShort(&ringBuf, power);
+	
+	// 发送请求包
+	// 注: 因为用的是环形队列 head是空出来的,所以指针需要向后推移一个字节
+	FSUS_SendPackage(huart, FSUS_CMD_SET_SERVO_ANGLE_BY_INTERVAL, size, buffer+1);
+	
+	if(wait){
+		return FSUS_Wait(huart, servo_id, angle, 0);  
+	}else{
+		return FSUS_STATUS_SUCCESS;
+	}
+	
+}
+
+/* 设置舵机的角度(指定转速) */
+FSUS_STATUS FSUS_SetServoAngleByVelocity(UART_HandleTypeDef *huart, uint8_t servo_id, \
+				float angle, float velocity, uint16_t t_acc, \
+				uint16_t t_dec, uint16_t  power, uint8_t wait){
+	// 创建环形缓冲队列
+	const uint8_t size = 11;
+	uint8_t buffer[size+1];
+	RingBufferTypeDef ringBuf;
+	RingBuffer_Init(&ringBuf, size, buffer);	
+	
+	// 数值约束
+	if(angle > 180.0f){
+		angle = 180.0f;
+	}else if(angle < -180.0f){
+		angle = -180.0f;
+	}
+	if(velocity < 1.0f){
+		velocity = 1.0f;
+	}else if(velocity > 750.0f){
+		velocity = 750.0f;
+	}
+	if(t_acc < 20){
+		t_acc = 20;
+	}
+	if(t_dec < 20){
+		t_dec = 20;
+	}
+	
+	// 协议打包
+	RingBuffer_WriteByte(&ringBuf, servo_id);
+	RingBuffer_WriteShort(&ringBuf, (int16_t)(10.0f*angle));
+	RingBuffer_WriteUShort(&ringBuf, (uint16_t)(10.0f*velocity));
+	RingBuffer_WriteUShort(&ringBuf, t_acc);
+	RingBuffer_WriteUShort(&ringBuf, t_dec);
+	RingBuffer_WriteUShort(&ringBuf, power);
+	
+	// 发送请求包
+	// 注: 因为用的是环形队列 head是空出来的,所以指针需要向后推移一个字节
+	FSUS_SendPackage(huart, FSUS_CMD_SET_SERVO_ANGLE_BY_VELOCITY, size, buffer+1);
+	
+	if(wait){
+		return FSUS_Wait(huart, servo_id, angle, 0); 
+	}else{
+		return FSUS_STATUS_SUCCESS;
+	}
+	
+}
+
+
+// 创建队列
+void RingBuffer_Init(RingBufferTypeDef* ringBuf, uint16_t capacity, uint8_t *buffer){
+    // RingBufferTypeDef *ringBuf = (RingBufferTypeDef *)malloc(sizeof(RingBufferTypeDef));
+	// Buffer内存申请成功
+	ringBuf->buffer = buffer;// (uint8_t *)malloc(ringBuf->size);
+	ringBuf->head = 0;
+	ringBuf->tail = 0;
+	// 尺寸size需要比容量capacity大一
+	ringBuf->size = capacity + 1;
+	// 数值初始化置为0
+	for (uint16_t i=0; i<ringBuf->size; i++){
+		ringBuf->buffer[i] = 0;
+	}
+	// printf("[RingBuffer_Init] ring buffer init pbuffer=%p\n", ringBuf->buffer);
+}

@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"imu_a-x\startup_stm32f103xb.o"
+"imu_a-x\main.o"
+"imu_a-x\gpio.o"
+"imu_a-x\stm32f1xx_it.o"
+"imu_a-x\stm32f1xx_hal_msp.o"
+"imu_a-x\imu_a-x.o"
+"imu_a-x\stm32f1xx_hal_gpio_ex.o"
+"imu_a-x\stm32f1xx_hal_tim.o"
+"imu_a-x\stm32f1xx_hal_tim_ex.o"
+"imu_a-x\stm32f1xx_hal.o"
+"imu_a-x\stm32f1xx_hal_rcc.o"
+"imu_a-x\stm32f1xx_hal_rcc_ex.o"
+"imu_a-x\stm32f1xx_hal_gpio.o"
+"imu_a-x\stm32f1xx_hal_dma.o"
+"imu_a-x\stm32f1xx_hal_cortex.o"
+"imu_a-x\stm32f1xx_hal_pwr.o"
+"imu_a-x\stm32f1xx_hal_flash.o"
+"imu_a-x\stm32f1xx_hal_flash_ex.o"
+"imu_a-x\stm32f1xx_hal_exti.o"
+"imu_a-x\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "IMU_a-x\IMU_a-x.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "IMU_a-x.map" -o IMU_a-x\IMU_a-x.axf

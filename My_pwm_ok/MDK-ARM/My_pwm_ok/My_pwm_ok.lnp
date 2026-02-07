@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"my_pwm_ok\startup_stm32f103xb.o"
+"my_pwm_ok\oled_drive.o"
+"my_pwm_ok\main.o"
+"my_pwm_ok\gpio.o"
+"my_pwm_ok\i2c.o"
+"my_pwm_ok\tim.o"
+"my_pwm_ok\stm32f1xx_it.o"
+"my_pwm_ok\stm32f1xx_hal_msp.o"
+"my_pwm_ok\stm32f1xx_hal_gpio_ex.o"
+"my_pwm_ok\stm32f1xx_hal_i2c.o"
+"my_pwm_ok\stm32f1xx_hal.o"
+"my_pwm_ok\stm32f1xx_hal_rcc.o"
+"my_pwm_ok\stm32f1xx_hal_rcc_ex.o"
+"my_pwm_ok\stm32f1xx_hal_gpio.o"
+"my_pwm_ok\stm32f1xx_hal_dma.o"
+"my_pwm_ok\stm32f1xx_hal_cortex.o"
+"my_pwm_ok\stm32f1xx_hal_pwr.o"
+"my_pwm_ok\stm32f1xx_hal_flash.o"
+"my_pwm_ok\stm32f1xx_hal_flash_ex.o"
+"my_pwm_ok\stm32f1xx_hal_exti.o"
+"my_pwm_ok\stm32f1xx_hal_tim.o"
+"my_pwm_ok\stm32f1xx_hal_tim_ex.o"
+"my_pwm_ok\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "My_pwm_ok\My_pwm_ok.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "My_pwm_ok.map" -o My_pwm_ok\My_pwm_ok.axf

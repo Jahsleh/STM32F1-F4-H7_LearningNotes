@@ -1,0 +1,1 @@
+stm32f407ve_can_odrive_com\startup_stm32f407xx.o: startup_stm32f407xx.s

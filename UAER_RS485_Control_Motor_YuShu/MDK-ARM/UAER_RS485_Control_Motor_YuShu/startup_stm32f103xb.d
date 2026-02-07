@@ -1,0 +1,1 @@
+uaer_rs485_control_motor_yushu\startup_stm32f103xb.o: startup_stm32f103xb.s

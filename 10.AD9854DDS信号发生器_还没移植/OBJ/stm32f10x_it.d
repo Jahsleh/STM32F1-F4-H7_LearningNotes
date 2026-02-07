@@ -1,0 +1,10 @@
+..\OBJ\stm32f10x_it.o: stm32f10x_it.c
+..\OBJ\stm32f10x_it.o: stm32f10x_it.h
+..\OBJ\stm32f10x_it.o: ..\CMSIS\stm32f10x.h
+..\OBJ\stm32f10x_it.o: ..\CMSIS\core_cm3.h
+..\OBJ\stm32f10x_it.o: D:\MDK4.7\ARM\ARMCC\bin\..\include\stdint.h
+..\OBJ\stm32f10x_it.o: ..\CMSIS\system_stm32f10x.h
+..\OBJ\stm32f10x_it.o: ..\USER\stm32f10x_conf.h
+..\OBJ\stm32f10x_it.o: ..\FWLib\inc\stm32f10x_gpio.h
+..\OBJ\stm32f10x_it.o: ..\CMSIS\stm32f10x.h
+..\OBJ\stm32f10x_it.o: ..\FWLib\inc\stm32f10x_rcc.h
